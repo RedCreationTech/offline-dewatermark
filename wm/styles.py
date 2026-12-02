@@ -7,7 +7,7 @@ from __future__ import annotations
 
 # 每个样式的可用检测通道（与 masks.estimate_single_page 的级联对应）
 STYLE_CHANNELS: dict[str, tuple[str, ...]] = {
-    "dot_grid": ("paper_grid", "periodic"),
+    "dot_grid": ("dot_lattice", "paper_grid", "periodic"),
     "tiled_text": ("repeated", "paper_repeat"),
     "big_center": ("document_overlay", "chromatic"),
     "heavy_dark": ("dark_text", "repeated", "paper_repeat"),

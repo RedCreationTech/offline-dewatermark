@@ -1,0 +1,1004 @@
+{
+  "type": "stratified",
+  "grid": "dot_lattice_v1",
+  "seed": 4242,
+  "dpi": 156.0,
+  "styles": [
+    "dot_grid"
+  ],
+  "groups": {
+    "基准": 3,
+    "点色组": 6,
+    "透明度组": 6,
+    "点距组": 6,
+    "点径组": 6,
+    "相位组": 3,
+    "分辨率组": 1,
+    "压缩组": 1,
+    "负例": 3
+  },
+  "total_samples": 35,
+  "note": "点阵候选检测器独立验证集（2026-11-27 计划阶段1生成）。底图独立 seed 渲染，与开发样本不同源；带 alpha 真值。仅用于候选验证，不得用于调参。",
+  "samples": [
+    {
+      "sample_id": "d000_基准_白底基准",
+      "style": "dot_grid",
+      "group": "基准",
+      "group_key": "基准",
+      "cell_key": "白底基准",
+      "negative": false,
+      "bg_type": "white",
+      "input_sha256": "45fa0cbd6ce756444f7dd45286c22be73e715d0e05d53687b408fe7f12e1f9a5",
+      "strength": 0.3,
+      "color_name": "浅灰",
+      "color_rgb": [
+        168.0,
+        168.0,
+        176.0
+      ],
+      "period_px": 33,
+      "dot_radius": 2.5,
+      "phase_offset": [
+        0.0,
+        0.0
+      ],
+      "dpi": 156.0,
+      "jpeg_q": 0,
+      "coverage": 0.01967,
+      "base_file": "D:\\gaocunbin\\workspace\\wm\\data\\点阵独立验证集_v1_20261127\\_底图\\base_white_1290x1824_clean.png",
+      "base_sha256": "3cf221414eeebd8d8b2283db6b0505dacbf6058430b96ecbd69fc806db18df22"
+    },
+    {
+      "sample_id": "d001_基准_文档底基准",
+      "style": "dot_grid",
+      "group": "基准",
+      "group_key": "基准",
+      "cell_key": "文档底基准",
+      "negative": false,
+      "bg_type": "document",
+      "input_sha256": "1bc56a3493430206592a715b149f3d4e39a732e7a42192935e496b71c333fe04",
+      "strength": 0.3,
+      "color_name": "浅灰",
+      "color_rgb": [
+        168.0,
+        168.0,
+        176.0
+      ],
+      "period_px": 33,
+      "dot_radius": 2.5,
+      "phase_offset": [
+        0.0,
+        0.0
+      ],
+      "dpi": 156.0,
+      "jpeg_q": 0,
+      "coverage": 0.01967,
+      "base_file": "D:\\gaocunbin\\workspace\\wm\\data\\点阵独立验证集_v1_20261127\\_底图\\base_document_1290x1824_clean.png",
+      "base_sha256": "a7ed22af84b3518e6557fe9b6683a15969c37678aaad144239a5c52fb3a23e93"
+    },
+    {
+      "sample_id": "d002_基准_照片底基准",
+      "style": "dot_grid",
+      "group": "基准",
+      "group_key": "基准",
+      "cell_key": "照片底基准",
+      "negative": false,
+      "bg_type": "photo",
+      "input_sha256": "7877d00cfbf1d08eec088cff8d460fc5aba4ff937adef4afd6efbdb7271c617d",
+      "strength": 0.3,
+      "color_name": "浅灰",
+      "color_rgb": [
+        168.0,
+        168.0,
+        176.0
+      ],
+      "period_px": 33,
+      "dot_radius": 2.5,
+      "phase_offset": [
+        0.0,
+        0.0
+      ],
+      "dpi": 156.0,
+      "jpeg_q": 0,
+      "coverage": 0.01967,
+      "base_file": "D:\\gaocunbin\\workspace\\wm\\data\\点阵独立验证集_v1_20261127\\_底图\\base_photo_1290x1824_clean.png",
+      "base_sha256": "a76fe2c34d8f9dfaaf05024f54b6f869fc3ee399f6d5dc01c3b2cfb15df5b2c0"
+    },
+    {
+      "sample_id": "d003_点色组_白底_深灰",
+      "style": "dot_grid",
+      "group": "点色组",
+      "group_key": "点色组",
+      "cell_key": "白底_深灰",
+      "negative": false,
+      "bg_type": "white",
+      "input_sha256": "1b7d3caf1919fc5e9fea26736a7cfe0e6353502e958a39e032abfadeeb563219",
+      "strength": 0.3,
+      "color_name": "深灰",
+      "color_rgb": [
+        62.0,
+        62.0,
+        72.0
+      ],
+      "period_px": 33,
+      "dot_radius": 2.5,
+      "phase_offset": [
+        0.0,
+        0.0
+      ],
+      "dpi": 156.0,
+      "jpeg_q": 0,
+      "coverage": 0.01967,
+      "base_file": "D:\\gaocunbin\\workspace\\wm\\data\\点阵独立验证集_v1_20261127\\_底图\\base_white_1290x1824_clean.png",
+      "base_sha256": "3cf221414eeebd8d8b2283db6b0505dacbf6058430b96ecbd69fc806db18df22"
+    },
+    {
+      "sample_id": "d004_点色组_白底_红",
+      "style": "dot_grid",
+      "group": "点色组",
+      "group_key": "点色组",
+      "cell_key": "白底_红",
+      "negative": false,
+      "bg_type": "white",
+      "input_sha256": "b7566a9c190c7f07f94cdfae7f877fbf0572136ac0e9fd74ae07cc18a4793985",
+      "strength": 0.3,
+      "color_name": "红",
+      "color_rgb": [
+        185.0,
+        75.0,
+        95.0
+      ],
+      "period_px": 33,
+      "dot_radius": 2.5,
+      "phase_offset": [
+        0.0,
+        0.0
+      ],
+      "dpi": 156.0,
+      "jpeg_q": 0,
+      "coverage": 0.01967,
+      "base_file": "D:\\gaocunbin\\workspace\\wm\\data\\点阵独立验证集_v1_20261127\\_底图\\base_white_1290x1824_clean.png",
+      "base_sha256": "3cf221414eeebd8d8b2283db6b0505dacbf6058430b96ecbd69fc806db18df22"
+    },
+    {
+      "sample_id": "d005_点色组_文档底_深灰",
+      "style": "dot_grid",
+      "group": "点色组",
+      "group_key": "点色组",
+      "cell_key": "文档底_深灰",
+      "negative": false,
+      "bg_type": "document",
+      "input_sha256": "ab1f52097c717ef41a5049522928925622c41a579e882750697530196a1e7005",
+      "strength": 0.3,
+      "color_name": "深灰",
+      "color_rgb": [
+        62.0,
+        62.0,
+        72.0
+      ],
+      "period_px": 33,
+      "dot_radius": 2.5,
+      "phase_offset": [
+        0.0,
+        0.0
+      ],
+      "dpi": 156.0,
+      "jpeg_q": 0,
+      "coverage": 0.01967,
+      "base_file": "D:\\gaocunbin\\workspace\\wm\\data\\点阵独立验证集_v1_20261127\\_底图\\base_document_1290x1824_clean.png",
+      "base_sha256": "a7ed22af84b3518e6557fe9b6683a15969c37678aaad144239a5c52fb3a23e93"
+    },
+    {
+      "sample_id": "d006_点色组_文档底_红",
+      "style": "dot_grid",
+      "group": "点色组",
+      "group_key": "点色组",
+      "cell_key": "文档底_红",
+      "negative": false,
+      "bg_type": "document",
+      "input_sha256": "89575a6ad0a5e0e8b26eec39c02c98968dd94e6e80f6be5516089fbe7d504ac2",
+      "strength": 0.3,
+      "color_name": "红",
+      "color_rgb": [
+        185.0,
+        75.0,
+        95.0
+      ],
+      "period_px": 33,
+      "dot_radius": 2.5,
+      "phase_offset": [
+        0.0,
+        0.0
+      ],
+      "dpi": 156.0,
+      "jpeg_q": 0,
+      "coverage": 0.01967,
+      "base_file": "D:\\gaocunbin\\workspace\\wm\\data\\点阵独立验证集_v1_20261127\\_底图\\base_document_1290x1824_clean.png",
+      "base_sha256": "a7ed22af84b3518e6557fe9b6683a15969c37678aaad144239a5c52fb3a23e93"
+    },
+    {
+      "sample_id": "d007_点色组_照片底_深灰",
+      "style": "dot_grid",
+      "group": "点色组",
+      "group_key": "点色组",
+      "cell_key": "照片底_深灰",
+      "negative": false,
+      "bg_type": "photo",
+      "input_sha256": "9f8c52443ff79bfb76100b3340ebcbc2a8a16d0fd1ace9e41ebc8d98e915e9bd",
+      "strength": 0.3,
+      "color_name": "深灰",
+      "color_rgb": [
+        62.0,
+        62.0,
+        72.0
+      ],
+      "period_px": 33,
+      "dot_radius": 2.5,
+      "phase_offset": [
+        0.0,
+        0.0
+      ],
+      "dpi": 156.0,
+      "jpeg_q": 0,
+      "coverage": 0.01967,
+      "base_file": "D:\\gaocunbin\\workspace\\wm\\data\\点阵独立验证集_v1_20261127\\_底图\\base_photo_1290x1824_clean.png",
+      "base_sha256": "a76fe2c34d8f9dfaaf05024f54b6f869fc3ee399f6d5dc01c3b2cfb15df5b2c0"
+    },
+    {
+      "sample_id": "d008_点色组_照片底_红",
+      "style": "dot_grid",
+      "group": "点色组",
+      "group_key": "点色组",
+      "cell_key": "照片底_红",
+      "negative": false,
+      "bg_type": "photo",
+      "input_sha256": "bf1e9617bb793d906fd8f9280a5cd74c5add72cb875f84a297ef61e2aea2da9d",
+      "strength": 0.3,
+      "color_name": "红",
+      "color_rgb": [
+        185.0,
+        75.0,
+        95.0
+      ],
+      "period_px": 33,
+      "dot_radius": 2.5,
+      "phase_offset": [
+        0.0,
+        0.0
+      ],
+      "dpi": 156.0,
+      "jpeg_q": 0,
+      "coverage": 0.01967,
+      "base_file": "D:\\gaocunbin\\workspace\\wm\\data\\点阵独立验证集_v1_20261127\\_底图\\base_photo_1290x1824_clean.png",
+      "base_sha256": "a76fe2c34d8f9dfaaf05024f54b6f869fc3ee399f6d5dc01c3b2cfb15df5b2c0"
+    },
+    {
+      "sample_id": "d009_透明度组_白底_强度10",
+      "style": "dot_grid",
+      "group": "透明度组",
+      "group_key": "透明度组",
+      "cell_key": "白底_强度10",
+      "negative": false,
+      "bg_type": "white",
+      "input_sha256": "d803cfbec42ddbd5f1576204739e0965d833c18fbb0af30bade073ee5076ebe0",
+      "strength": 0.1,
+      "color_name": "浅灰",
+      "color_rgb": [
+        168.0,
+        168.0,
+        176.0
+      ],
+      "period_px": 33,
+      "dot_radius": 2.5,
+      "phase_offset": [
+        0.0,
+        0.0
+      ],
+      "dpi": 156.0,
+      "jpeg_q": 0,
+      "coverage": 0.01967,
+      "base_file": "D:\\gaocunbin\\workspace\\wm\\data\\点阵独立验证集_v1_20261127\\_底图\\base_white_1290x1824_clean.png",
+      "base_sha256": "3cf221414eeebd8d8b2283db6b0505dacbf6058430b96ecbd69fc806db18df22"
+    },
+    {
+      "sample_id": "d010_透明度组_白底_强度50",
+      "style": "dot_grid",
+      "group": "透明度组",
+      "group_key": "透明度组",
+      "cell_key": "白底_强度50",
+      "negative": false,
+      "bg_type": "white",
+      "input_sha256": "cf1a2d00363b08e610d3f7ec39d75cb89c519128f54838b516783eda494679b1",
+      "strength": 0.5,
+      "color_name": "浅灰",
+      "color_rgb": [
+        168.0,
+        168.0,
+        176.0
+      ],
+      "period_px": 33,
+      "dot_radius": 2.5,
+      "phase_offset": [
+        0.0,
+        0.0
+      ],
+      "dpi": 156.0,
+      "jpeg_q": 0,
+      "coverage": 0.01967,
+      "base_file": "D:\\gaocunbin\\workspace\\wm\\data\\点阵独立验证集_v1_20261127\\_底图\\base_white_1290x1824_clean.png",
+      "base_sha256": "3cf221414eeebd8d8b2283db6b0505dacbf6058430b96ecbd69fc806db18df22"
+    },
+    {
+      "sample_id": "d011_透明度组_文档底_强度10",
+      "style": "dot_grid",
+      "group": "透明度组",
+      "group_key": "透明度组",
+      "cell_key": "文档底_强度10",
+      "negative": false,
+      "bg_type": "document",
+      "input_sha256": "7239c6fdba223b0a1958ced9bc2a37343934c38c86b249baa6fd2e6fbd12bf5f",
+      "strength": 0.1,
+      "color_name": "浅灰",
+      "color_rgb": [
+        168.0,
+        168.0,
+        176.0
+      ],
+      "period_px": 33,
+      "dot_radius": 2.5,
+      "phase_offset": [
+        0.0,
+        0.0
+      ],
+      "dpi": 156.0,
+      "jpeg_q": 0,
+      "coverage": 0.01967,
+      "base_file": "D:\\gaocunbin\\workspace\\wm\\data\\点阵独立验证集_v1_20261127\\_底图\\base_document_1290x1824_clean.png",
+      "base_sha256": "a7ed22af84b3518e6557fe9b6683a15969c37678aaad144239a5c52fb3a23e93"
+    },
+    {
+      "sample_id": "d012_透明度组_文档底_强度50",
+      "style": "dot_grid",
+      "group": "透明度组",
+      "group_key": "透明度组",
+      "cell_key": "文档底_强度50",
+      "negative": false,
+      "bg_type": "document",
+      "input_sha256": "c2a3c5e6219d3a775f087933710855e9774e3b5fa398bd23103ccac9ea6fe550",
+      "strength": 0.5,
+      "color_name": "浅灰",
+      "color_rgb": [
+        168.0,
+        168.0,
+        176.0
+      ],
+      "period_px": 33,
+      "dot_radius": 2.5,
+      "phase_offset": [
+        0.0,
+        0.0
+      ],
+      "dpi": 156.0,
+      "jpeg_q": 0,
+      "coverage": 0.01967,
+      "base_file": "D:\\gaocunbin\\workspace\\wm\\data\\点阵独立验证集_v1_20261127\\_底图\\base_document_1290x1824_clean.png",
+      "base_sha256": "a7ed22af84b3518e6557fe9b6683a15969c37678aaad144239a5c52fb3a23e93"
+    },
+    {
+      "sample_id": "d013_透明度组_照片底_强度10",
+      "style": "dot_grid",
+      "group": "透明度组",
+      "group_key": "透明度组",
+      "cell_key": "照片底_强度10",
+      "negative": false,
+      "bg_type": "photo",
+      "input_sha256": "27726752dfaee0bde869a5dcf0fc3a4f33f1dd7047acbe8f9076d3cf9bdff3a5",
+      "strength": 0.1,
+      "color_name": "浅灰",
+      "color_rgb": [
+        168.0,
+        168.0,
+        176.0
+      ],
+      "period_px": 33,
+      "dot_radius": 2.5,
+      "phase_offset": [
+        0.0,
+        0.0
+      ],
+      "dpi": 156.0,
+      "jpeg_q": 0,
+      "coverage": 0.01967,
+      "base_file": "D:\\gaocunbin\\workspace\\wm\\data\\点阵独立验证集_v1_20261127\\_底图\\base_photo_1290x1824_clean.png",
+      "base_sha256": "a76fe2c34d8f9dfaaf05024f54b6f869fc3ee399f6d5dc01c3b2cfb15df5b2c0"
+    },
+    {
+      "sample_id": "d014_透明度组_照片底_强度50",
+      "style": "dot_grid",
+      "group": "透明度组",
+      "group_key": "透明度组",
+      "cell_key": "照片底_强度50",
+      "negative": false,
+      "bg_type": "photo",
+      "input_sha256": "1c5eccd38cf853f848eeb0954ed4ea9d51932457a2ca0aa089cada686c0439fe",
+      "strength": 0.5,
+      "color_name": "浅灰",
+      "color_rgb": [
+        168.0,
+        168.0,
+        176.0
+      ],
+      "period_px": 33,
+      "dot_radius": 2.5,
+      "phase_offset": [
+        0.0,
+        0.0
+      ],
+      "dpi": 156.0,
+      "jpeg_q": 0,
+      "coverage": 0.01967,
+      "base_file": "D:\\gaocunbin\\workspace\\wm\\data\\点阵独立验证集_v1_20261127\\_底图\\base_photo_1290x1824_clean.png",
+      "base_sha256": "a76fe2c34d8f9dfaaf05024f54b6f869fc3ee399f6d5dc01c3b2cfb15df5b2c0"
+    },
+    {
+      "sample_id": "d015_点距组_白底_点距24",
+      "style": "dot_grid",
+      "group": "点距组",
+      "group_key": "点距组",
+      "cell_key": "白底_点距24",
+      "negative": false,
+      "bg_type": "white",
+      "input_sha256": "a974f9fe3bb7da267bcfa951836fc9e5492a35811fdba35492853195526bd114",
+      "strength": 0.3,
+      "color_name": "浅灰",
+      "color_rgb": [
+        168.0,
+        168.0,
+        176.0
+      ],
+      "period_px": 24,
+      "dot_radius": 1.82,
+      "phase_offset": [
+        0.0,
+        0.0
+      ],
+      "dpi": 156.0,
+      "jpeg_q": 0,
+      "coverage": 0.02255,
+      "base_file": "D:\\gaocunbin\\workspace\\wm\\data\\点阵独立验证集_v1_20261127\\_底图\\base_white_1290x1824_clean.png",
+      "base_sha256": "3cf221414eeebd8d8b2283db6b0505dacbf6058430b96ecbd69fc806db18df22"
+    },
+    {
+      "sample_id": "d016_点距组_白底_点距42",
+      "style": "dot_grid",
+      "group": "点距组",
+      "group_key": "点距组",
+      "cell_key": "白底_点距42",
+      "negative": false,
+      "bg_type": "white",
+      "input_sha256": "3f964962c0b20b54b05149c1d4f2dd5c8199ac17d0c904671474b57db1d42bb2",
+      "strength": 0.3,
+      "color_name": "浅灰",
+      "color_rgb": [
+        168.0,
+        168.0,
+        176.0
+      ],
+      "period_px": 42,
+      "dot_radius": 3.18,
+      "phase_offset": [
+        0.0,
+        0.0
+      ],
+      "dpi": 156.0,
+      "jpeg_q": 0,
+      "coverage": 0.02097,
+      "base_file": "D:\\gaocunbin\\workspace\\wm\\data\\点阵独立验证集_v1_20261127\\_底图\\base_white_1290x1824_clean.png",
+      "base_sha256": "3cf221414eeebd8d8b2283db6b0505dacbf6058430b96ecbd69fc806db18df22"
+    },
+    {
+      "sample_id": "d017_点距组_文档底_点距24",
+      "style": "dot_grid",
+      "group": "点距组",
+      "group_key": "点距组",
+      "cell_key": "文档底_点距24",
+      "negative": false,
+      "bg_type": "document",
+      "input_sha256": "71461ddcb133428535b640bbebec4379dc6d5db358f779037b4e64cf45aadbd5",
+      "strength": 0.3,
+      "color_name": "浅灰",
+      "color_rgb": [
+        168.0,
+        168.0,
+        176.0
+      ],
+      "period_px": 24,
+      "dot_radius": 1.82,
+      "phase_offset": [
+        0.0,
+        0.0
+      ],
+      "dpi": 156.0,
+      "jpeg_q": 0,
+      "coverage": 0.02255,
+      "base_file": "D:\\gaocunbin\\workspace\\wm\\data\\点阵独立验证集_v1_20261127\\_底图\\base_document_1290x1824_clean.png",
+      "base_sha256": "a7ed22af84b3518e6557fe9b6683a15969c37678aaad144239a5c52fb3a23e93"
+    },
+    {
+      "sample_id": "d018_点距组_文档底_点距42",
+      "style": "dot_grid",
+      "group": "点距组",
+      "group_key": "点距组",
+      "cell_key": "文档底_点距42",
+      "negative": false,
+      "bg_type": "document",
+      "input_sha256": "ac73b24efdc58a25a0876588897601d775fc55a4f6ad1a5a2914023406b5f13b",
+      "strength": 0.3,
+      "color_name": "浅灰",
+      "color_rgb": [
+        168.0,
+        168.0,
+        176.0
+      ],
+      "period_px": 42,
+      "dot_radius": 3.18,
+      "phase_offset": [
+        0.0,
+        0.0
+      ],
+      "dpi": 156.0,
+      "jpeg_q": 0,
+      "coverage": 0.02097,
+      "base_file": "D:\\gaocunbin\\workspace\\wm\\data\\点阵独立验证集_v1_20261127\\_底图\\base_document_1290x1824_clean.png",
+      "base_sha256": "a7ed22af84b3518e6557fe9b6683a15969c37678aaad144239a5c52fb3a23e93"
+    },
+    {
+      "sample_id": "d019_点距组_照片底_点距24",
+      "style": "dot_grid",
+      "group": "点距组",
+      "group_key": "点距组",
+      "cell_key": "照片底_点距24",
+      "negative": false,
+      "bg_type": "photo",
+      "input_sha256": "6f65d5c2363e21a0f439e788466b081a53a8019465530d24ae49536a01568d02",
+      "strength": 0.3,
+      "color_name": "浅灰",
+      "color_rgb": [
+        168.0,
+        168.0,
+        176.0
+      ],
+      "period_px": 24,
+      "dot_radius": 1.82,
+      "phase_offset": [
+        0.0,
+        0.0
+      ],
+      "dpi": 156.0,
+      "jpeg_q": 0,
+      "coverage": 0.02255,
+      "base_file": "D:\\gaocunbin\\workspace\\wm\\data\\点阵独立验证集_v1_20261127\\_底图\\base_photo_1290x1824_clean.png",
+      "base_sha256": "a76fe2c34d8f9dfaaf05024f54b6f869fc3ee399f6d5dc01c3b2cfb15df5b2c0"
+    },
+    {
+      "sample_id": "d020_点距组_照片底_点距42",
+      "style": "dot_grid",
+      "group": "点距组",
+      "group_key": "点距组",
+      "cell_key": "照片底_点距42",
+      "negative": false,
+      "bg_type": "photo",
+      "input_sha256": "70a270f860cf9416407e0e9140bf8d88813b54a130f71c33e34ec3f65f68f56f",
+      "strength": 0.3,
+      "color_name": "浅灰",
+      "color_rgb": [
+        168.0,
+        168.0,
+        176.0
+      ],
+      "period_px": 42,
+      "dot_radius": 3.18,
+      "phase_offset": [
+        0.0,
+        0.0
+      ],
+      "dpi": 156.0,
+      "jpeg_q": 0,
+      "coverage": 0.02097,
+      "base_file": "D:\\gaocunbin\\workspace\\wm\\data\\点阵独立验证集_v1_20261127\\_底图\\base_photo_1290x1824_clean.png",
+      "base_sha256": "a76fe2c34d8f9dfaaf05024f54b6f869fc3ee399f6d5dc01c3b2cfb15df5b2c0"
+    },
+    {
+      "sample_id": "d021_点径组_白底_点径1.5",
+      "style": "dot_grid",
+      "group": "点径组",
+      "group_key": "点径组",
+      "cell_key": "白底_点径1.5",
+      "negative": false,
+      "bg_type": "white",
+      "input_sha256": "d2bbbb53cb8ed3bdb03632baf6216397cd92b0deecb2876096412e43801eb360",
+      "strength": 0.3,
+      "color_name": "浅灰",
+      "color_rgb": [
+        168.0,
+        168.0,
+        176.0
+      ],
+      "period_px": 33,
+      "dot_radius": 1.5,
+      "phase_offset": [
+        0.0,
+        0.0
+      ],
+      "dpi": 156.0,
+      "jpeg_q": 0,
+      "coverage": 0.00845,
+      "base_file": "D:\\gaocunbin\\workspace\\wm\\data\\点阵独立验证集_v1_20261127\\_底图\\base_white_1290x1824_clean.png",
+      "base_sha256": "3cf221414eeebd8d8b2283db6b0505dacbf6058430b96ecbd69fc806db18df22"
+    },
+    {
+      "sample_id": "d022_点径组_白底_点径3.5",
+      "style": "dot_grid",
+      "group": "点径组",
+      "group_key": "点径组",
+      "cell_key": "白底_点径3.5",
+      "negative": false,
+      "bg_type": "white",
+      "input_sha256": "a58e72a952184c2f324be3039ef272f3693b3abb14a6444ae48d3869d5d9e24a",
+      "strength": 0.3,
+      "color_name": "浅灰",
+      "color_rgb": [
+        168.0,
+        168.0,
+        176.0
+      ],
+      "period_px": 33,
+      "dot_radius": 3.5,
+      "phase_offset": [
+        0.0,
+        0.0
+      ],
+      "dpi": 156.0,
+      "jpeg_q": 0,
+      "coverage": 0.04195,
+      "base_file": "D:\\gaocunbin\\workspace\\wm\\data\\点阵独立验证集_v1_20261127\\_底图\\base_white_1290x1824_clean.png",
+      "base_sha256": "3cf221414eeebd8d8b2283db6b0505dacbf6058430b96ecbd69fc806db18df22"
+    },
+    {
+      "sample_id": "d023_点径组_文档底_点径1.5",
+      "style": "dot_grid",
+      "group": "点径组",
+      "group_key": "点径组",
+      "cell_key": "文档底_点径1.5",
+      "negative": false,
+      "bg_type": "document",
+      "input_sha256": "1f307daa46e27565f687e22195650361650197d5cd8d9bc2e9f720c7ee3f9658",
+      "strength": 0.3,
+      "color_name": "浅灰",
+      "color_rgb": [
+        168.0,
+        168.0,
+        176.0
+      ],
+      "period_px": 33,
+      "dot_radius": 1.5,
+      "phase_offset": [
+        0.0,
+        0.0
+      ],
+      "dpi": 156.0,
+      "jpeg_q": 0,
+      "coverage": 0.00845,
+      "base_file": "D:\\gaocunbin\\workspace\\wm\\data\\点阵独立验证集_v1_20261127\\_底图\\base_document_1290x1824_clean.png",
+      "base_sha256": "a7ed22af84b3518e6557fe9b6683a15969c37678aaad144239a5c52fb3a23e93"
+    },
+    {
+      "sample_id": "d024_点径组_文档底_点径3.5",
+      "style": "dot_grid",
+      "group": "点径组",
+      "group_key": "点径组",
+      "cell_key": "文档底_点径3.5",
+      "negative": false,
+      "bg_type": "document",
+      "input_sha256": "b47c95d01aacb347be3d4f384ab14e79b15cd8b910c4d57f1a6741788d97cf2c",
+      "strength": 0.3,
+      "color_name": "浅灰",
+      "color_rgb": [
+        168.0,
+        168.0,
+        176.0
+      ],
+      "period_px": 33,
+      "dot_radius": 3.5,
+      "phase_offset": [
+        0.0,
+        0.0
+      ],
+      "dpi": 156.0,
+      "jpeg_q": 0,
+      "coverage": 0.04195,
+      "base_file": "D:\\gaocunbin\\workspace\\wm\\data\\点阵独立验证集_v1_20261127\\_底图\\base_document_1290x1824_clean.png",
+      "base_sha256": "a7ed22af84b3518e6557fe9b6683a15969c37678aaad144239a5c52fb3a23e93"
+    },
+    {
+      "sample_id": "d025_点径组_照片底_点径1.5",
+      "style": "dot_grid",
+      "group": "点径组",
+      "group_key": "点径组",
+      "cell_key": "照片底_点径1.5",
+      "negative": false,
+      "bg_type": "photo",
+      "input_sha256": "02f49610d1a8371d6a84edc5ab6861da52cb83ca32181dc62d5c1a11f50eae3f",
+      "strength": 0.3,
+      "color_name": "浅灰",
+      "color_rgb": [
+        168.0,
+        168.0,
+        176.0
+      ],
+      "period_px": 33,
+      "dot_radius": 1.5,
+      "phase_offset": [
+        0.0,
+        0.0
+      ],
+      "dpi": 156.0,
+      "jpeg_q": 0,
+      "coverage": 0.00845,
+      "base_file": "D:\\gaocunbin\\workspace\\wm\\data\\点阵独立验证集_v1_20261127\\_底图\\base_photo_1290x1824_clean.png",
+      "base_sha256": "a76fe2c34d8f9dfaaf05024f54b6f869fc3ee399f6d5dc01c3b2cfb15df5b2c0"
+    },
+    {
+      "sample_id": "d026_点径组_照片底_点径3.5",
+      "style": "dot_grid",
+      "group": "点径组",
+      "group_key": "点径组",
+      "cell_key": "照片底_点径3.5",
+      "negative": false,
+      "bg_type": "photo",
+      "input_sha256": "46ae8b629c70d82f01fbd2f312c171bd47ad4023c26370db006082684bf2ff9d",
+      "strength": 0.3,
+      "color_name": "浅灰",
+      "color_rgb": [
+        168.0,
+        168.0,
+        176.0
+      ],
+      "period_px": 33,
+      "dot_radius": 3.5,
+      "phase_offset": [
+        0.0,
+        0.0
+      ],
+      "dpi": 156.0,
+      "jpeg_q": 0,
+      "coverage": 0.04195,
+      "base_file": "D:\\gaocunbin\\workspace\\wm\\data\\点阵独立验证集_v1_20261127\\_底图\\base_photo_1290x1824_clean.png",
+      "base_sha256": "a76fe2c34d8f9dfaaf05024f54b6f869fc3ee399f6d5dc01c3b2cfb15df5b2c0"
+    },
+    {
+      "sample_id": "d027_相位组_白底_半相位",
+      "style": "dot_grid",
+      "group": "相位组",
+      "group_key": "相位组",
+      "cell_key": "白底_半相位",
+      "negative": false,
+      "bg_type": "white",
+      "input_sha256": "14e9dd1b98a0c76a6954b14fbf93ba2046ae109473813728a04d03e9c14a87f5",
+      "strength": 0.3,
+      "color_name": "浅灰",
+      "color_rgb": [
+        168.0,
+        168.0,
+        176.0
+      ],
+      "period_px": 33,
+      "dot_radius": 2.5,
+      "phase_offset": [
+        16.5,
+        16.5
+      ],
+      "dpi": 156.0,
+      "jpeg_q": 0,
+      "coverage": 0.02188,
+      "base_file": "D:\\gaocunbin\\workspace\\wm\\data\\点阵独立验证集_v1_20261127\\_底图\\base_white_1290x1824_clean.png",
+      "base_sha256": "3cf221414eeebd8d8b2283db6b0505dacbf6058430b96ecbd69fc806db18df22"
+    },
+    {
+      "sample_id": "d028_相位组_文档底_半相位",
+      "style": "dot_grid",
+      "group": "相位组",
+      "group_key": "相位组",
+      "cell_key": "文档底_半相位",
+      "negative": false,
+      "bg_type": "document",
+      "input_sha256": "3b227da4c395078cc6ca1fef7a8b4dabf567013aae1a6092a5fa8229d65ae974",
+      "strength": 0.3,
+      "color_name": "浅灰",
+      "color_rgb": [
+        168.0,
+        168.0,
+        176.0
+      ],
+      "period_px": 33,
+      "dot_radius": 2.5,
+      "phase_offset": [
+        16.5,
+        16.5
+      ],
+      "dpi": 156.0,
+      "jpeg_q": 0,
+      "coverage": 0.02188,
+      "base_file": "D:\\gaocunbin\\workspace\\wm\\data\\点阵独立验证集_v1_20261127\\_底图\\base_document_1290x1824_clean.png",
+      "base_sha256": "a7ed22af84b3518e6557fe9b6683a15969c37678aaad144239a5c52fb3a23e93"
+    },
+    {
+      "sample_id": "d029_相位组_照片底_半相位",
+      "style": "dot_grid",
+      "group": "相位组",
+      "group_key": "相位组",
+      "cell_key": "照片底_半相位",
+      "negative": false,
+      "bg_type": "photo",
+      "input_sha256": "01df4c400b71e19cf0d6d25a5476d176e3094ce230ec863c3a0a54719bfda4e2",
+      "strength": 0.3,
+      "color_name": "浅灰",
+      "color_rgb": [
+        168.0,
+        168.0,
+        176.0
+      ],
+      "period_px": 33,
+      "dot_radius": 2.5,
+      "phase_offset": [
+        16.5,
+        16.5
+      ],
+      "dpi": 156.0,
+      "jpeg_q": 0,
+      "coverage": 0.02188,
+      "base_file": "D:\\gaocunbin\\workspace\\wm\\data\\点阵独立验证集_v1_20261127\\_底图\\base_photo_1290x1824_clean.png",
+      "base_sha256": "a76fe2c34d8f9dfaaf05024f54b6f869fc3ee399f6d5dc01c3b2cfb15df5b2c0"
+    },
+    {
+      "sample_id": "d030_分辨率组_文档底_低分辨率",
+      "style": "dot_grid",
+      "group": "分辨率组",
+      "group_key": "分辨率组",
+      "cell_key": "文档底_低分辨率",
+      "negative": false,
+      "bg_type": "document",
+      "input_sha256": "a278456d7ffe8589e76659b4cd55c1c04ea562e6e91dad5b2e951df748457e39",
+      "strength": 0.3,
+      "color_name": "浅灰",
+      "color_rgb": [
+        168.0,
+        168.0,
+        176.0
+      ],
+      "period_px": 33,
+      "dot_radius": 2.5,
+      "phase_offset": [
+        0.0,
+        0.0
+      ],
+      "dpi": 109.5,
+      "jpeg_q": 0,
+      "coverage": 0.01931,
+      "base_file": "D:\\gaocunbin\\workspace\\wm\\data\\点阵独立验证集_v1_20261127\\_底图\\base_document_906x1280_clean.png",
+      "base_sha256": "fcb2a76eb2d44dd97400e71c6ede4dc51ab0ae83069421be10fe8d749ad6ad8e"
+    },
+    {
+      "sample_id": "d031_压缩组_文档底_JPEG70",
+      "style": "dot_grid",
+      "group": "压缩组",
+      "group_key": "压缩组",
+      "cell_key": "文档底_JPEG70",
+      "negative": false,
+      "bg_type": "document",
+      "input_sha256": "320096019fc12476ca97f6baeb499119d5db7e36d49b27fff757d1751b52dc82",
+      "strength": 0.3,
+      "color_name": "浅灰",
+      "color_rgb": [
+        168.0,
+        168.0,
+        176.0
+      ],
+      "period_px": 33,
+      "dot_radius": 2.5,
+      "phase_offset": [
+        0.0,
+        0.0
+      ],
+      "dpi": 156.0,
+      "jpeg_q": 70,
+      "coverage": 0.01967,
+      "base_file": "D:\\gaocunbin\\workspace\\wm\\data\\点阵独立验证集_v1_20261127\\_底图\\base_document_1290x1824_clean.png",
+      "base_sha256": "a7ed22af84b3518e6557fe9b6683a15969c37678aaad144239a5c52fb3a23e93"
+    },
+    {
+      "sample_id": "d032_负例_白底_无水印",
+      "style": "none",
+      "group": "负例",
+      "group_key": "负例",
+      "cell_key": "白底_无水印",
+      "negative": true,
+      "bg_type": "white",
+      "input_sha256": "3cf221414eeebd8d8b2283db6b0505dacbf6058430b96ecbd69fc806db18df22",
+      "strength": 0.0,
+      "color_name": "浅灰",
+      "color_rgb": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "period_px": 33,
+      "dot_radius": 2.5,
+      "phase_offset": [
+        0.0,
+        0.0
+      ],
+      "dpi": 156.0,
+      "jpeg_q": 0,
+      "coverage": 0.0,
+      "base_file": "D:\\gaocunbin\\workspace\\wm\\data\\点阵独立验证集_v1_20261127\\_底图\\base_white_1290x1824_clean.png",
+      "base_sha256": "3cf221414eeebd8d8b2283db6b0505dacbf6058430b96ecbd69fc806db18df22"
+    },
+    {
+      "sample_id": "d033_负例_文档底_无水印",
+      "style": "none",
+      "group": "负例",
+      "group_key": "负例",
+      "cell_key": "文档底_无水印",
+      "negative": true,
+      "bg_type": "document",
+      "input_sha256": "a7ed22af84b3518e6557fe9b6683a15969c37678aaad144239a5c52fb3a23e93",
+      "strength": 0.0,
+      "color_name": "浅灰",
+      "color_rgb": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "period_px": 33,
+      "dot_radius": 2.5,
+      "phase_offset": [
+        0.0,
+        0.0
+      ],
+      "dpi": 156.0,
+      "jpeg_q": 0,
+      "coverage": 0.0,
+      "base_file": "D:\\gaocunbin\\workspace\\wm\\data\\点阵独立验证集_v1_20261127\\_底图\\base_document_1290x1824_clean.png",
+      "base_sha256": "a7ed22af84b3518e6557fe9b6683a15969c37678aaad144239a5c52fb3a23e93"
+    },
+    {
+      "sample_id": "d034_负例_照片底_无水印",
+      "style": "none",
+      "group": "负例",
+      "group_key": "负例",
+      "cell_key": "照片底_无水印",
+      "negative": true,
+      "bg_type": "photo",
+      "input_sha256": "a76fe2c34d8f9dfaaf05024f54b6f869fc3ee399f6d5dc01c3b2cfb15df5b2c0",
+      "strength": 0.0,
+      "color_name": "浅灰",
+      "color_rgb": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "period_px": 33,
+      "dot_radius": 2.5,
+      "phase_offset": [
+        0.0,
+        0.0
+      ],
+      "dpi": 156.0,
+      "jpeg_q": 0,
+      "coverage": 0.0,
+      "base_file": "D:\\gaocunbin\\workspace\\wm\\data\\点阵独立验证集_v1_20261127\\_底图\\base_photo_1290x1824_clean.png",
+      "base_sha256": "a76fe2c34d8f9dfaaf05024f54b6f869fc3ee399f6d5dc01c3b2cfb15df5b2c0"
+    }
+  ]
+}

@@ -410,6 +410,15 @@ def _estimate_single_page(img: np.ndarray, thr: Thresholds = Thresholds(),
             located.instances = _instances(located.alpha, thr)
             return located
 
+    if (thr.experimental_dot_lattice
+            or (channels is not None and 'dot_lattice' in channels)):
+        # 点阵候选检测器（模板匹配点检测+点集晶格拟合）：仅在显式选择
+        # 点阵样式或实验开关下运行，不进默认级联（2026-11-27 计划阶段2）。
+        from . import dot_lattice
+        located = dot_lattice.estimate(img, thr)
+        if located is not None:
+            located.instances = _instances(located.alpha, thr)
+            return located
     if wanted("paper_grid"):
         located = paper_grid.estimate(img)
         if located is not None:

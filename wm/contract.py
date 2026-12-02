@@ -90,6 +90,10 @@ class Thresholds:
     experimental_colour_refinement: bool = False  # opt-in; no independent holdout claim
     experimental_seed_preservation: bool = False  # source-supported old strokes; opt-in candidate
     experimental_oblique_detection: bool = False  # balanced chromatic fallback; opt-in candidate
+    # Candidate dot-lattice detector (wm/dot_lattice.py): template-matched blob
+    # points + point-set lattice fit. Opt-in only — explicit dot_grid style lock
+    # or this flag; never in the default cascade (2026-11-27 计划阶段2).
+    experimental_dot_lattice: bool = False
     # Region-level uniform-tint inverse for sub-threshold stains on an ample
     # paper reference. Isolated candidate: off by default, style-gated; the
     # measured opacity rides overlay_opacity because alpha sits below
